@@ -91,6 +91,6 @@ Create and run the docker image with following image.
 
 Eventually, the Photo Site is accessible the public IPv4 DNS of the EC2 instance at port 3000.
 
-# Author
+## Author
 
 Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
