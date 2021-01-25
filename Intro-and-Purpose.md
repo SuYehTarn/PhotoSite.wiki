@@ -1,13 +1,13 @@
 # Photo Site
 
-Photo Site is a project of a Ruby on Rails web application demonstration. Photo Site presents would have following simple functions.
+Photo Site is a project of a Ruby on Rails web application demonstration. Photo Site presents would have following functionalities.
 
 1. Listing all users in a table on the front page.
 2. Presenting the photo-related data for each photo.
 
 ## Apply Rails Web Framework
 
-In order to implement these functions, The basic skill of MVC framework is applied. User, Photo, and Comment models and related migrations are created. Controller and related routes for these two main functions are created. Some helpers for these functions are created. 
+In order to implement these functionalities, The basic skill of MVC framework is applied. User, Photo, and Comment models and related migrations are created. Controller and related routes for these two main functionalities are created. Some helpers for these functionalities are created. 
 
 ## Prepare Docker Image
 
