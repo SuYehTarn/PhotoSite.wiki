@@ -56,7 +56,7 @@ Push the Docker image to the Docker Hub under the root direction of the web appl
 
 ## AWS related
 
-### Create an Amazon S3 Bucket
+### Create Amazon S3 Bucket
 
 Login Amazon account and create a S3 bucket. Upload the images to the bucket and place in to direction ```/assets/images```.
 
