@@ -62,7 +62,7 @@ Login Amazon account and create a S3 bucket. Upload the images to the bucket and
 
 ### Create Amazon EC2 Instance
 
-Login Amazon account and create an EC2 instance of Ubuntu Server 20.04 LTS (HVM). See [video](https://youtu.be/mBp1UT99j3s). Refer [Amazon EC2 documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html).
+Login Amazon account and create an EC2 instance of Ubuntu Server 20.04 LTS (HVM). See [video](https://youtu.be/mBp1UT99j3s). Refer to [Amazon EC2 documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html).
 
 ## Create Docker Container
 
