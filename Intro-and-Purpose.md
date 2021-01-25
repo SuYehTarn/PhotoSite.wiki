@@ -54,7 +54,7 @@ Push the Docker image to the Docker Hub under the root direction of the web appl
 
 ```docker push <docker-hub-user-id>@photo-site```
 
-## AWS related
+## AWS Related
 
 ### Create Amazon S3 Bucket
 
