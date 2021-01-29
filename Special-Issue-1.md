@@ -11,7 +11,7 @@ About exporting Ec2 instance, see this [guide](https://docs.aws.amazon.com/vm-im
 
 Create a bucket named ```photo-site-image```. Set ACL for the bucket. Create a sub-directory ```vms``` in the bucket.
 
-## Exporting
+## Export
 
 Run following [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html) command and set the ```aws_access_key_id```, ```aws_secret_access_key```, and ```region```.
 ```
