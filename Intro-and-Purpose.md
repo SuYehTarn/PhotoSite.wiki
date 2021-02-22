@@ -48,9 +48,13 @@ Build the Docker image under the root direction of the web application project w
 
 ### Push Docker Image
 
+Login Docker Hub with the following command.
+
+```docker login```
+
 Create a repository with the same name of this Docker image on the Docker Hub. See [here](https://docs.docker.com/docker-hub/repos/).
 
-Push the Docker image to the Docker Hub under the root direction of the web application project with following command.
+Push the Docker image to the Docker Hub under the root direction of the web application project with the following command.
 
 ```docker push <docker-hub-user-id>/photo-site```
 
