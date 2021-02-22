@@ -6,3 +6,5 @@ For AWS EC2 instances with Ubuntu 16.04, 18.04, and 20.04 environment, the ```.o
 Recently, there is a similar [report](https://forums.aws.amazon.com/thread.jspa?messageID=968862#968862).
 
 Review the [OS systems supported](https://docs.aws.amazon.com/vm-import/latest/userguide/vmie_prereqs.html) for importing and exporting from AWS EC2, Ubuntu 18.04 and 16.04 are listed. This may explain the failure of importing ```.ova``` file based on Ubuntu 20.04, but still cannot explain the two other situations.
+
+Using Amazon Linus 2 do not encounter the same problem.
