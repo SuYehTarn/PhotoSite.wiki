@@ -52,7 +52,7 @@ Create a repository with the same name of this Docker image on the Docker Hub. S
 
 Push the Docker image to the Docker Hub under the root direction of the web application project with following command.
 
-```docker push <docker-hub-user-id>@photo-site```
+```docker push <docker-hub-user-id>/photo-site```
 
 ## AWS Related
 
