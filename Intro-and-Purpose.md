@@ -96,7 +96,7 @@ The following step pass those environment variables with docker CLI.
 
 Create and run the docker image with following image.
 
-```sudo docker run -dp 3000:3000 <docker-hub-user-id>/photo-site --env-file aws.env```
+```sudo docker run -dp 3000:3000 --env-file aws.env <docker-hub-user-id>/photo-site```
 
 Eventually, the Photo Site is accessible the public IPv4 DNS of the EC2 instance at port 3000.
 
