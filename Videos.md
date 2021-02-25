@@ -18,6 +18,9 @@ As we want to run an RoR web application, we take advantage of Docker for setup 
 # PhotoSite Functionalities
 [https://youtu.be/_yvCrOihZWg](https://youtu.be/_yvCrOihZWg)
 
+# Building Docker Image
+[https://youtu.be/kRBRpnY-sqo](https://youtu.be/kRBRpnY-sqo)
+
 # Author
 
 Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
