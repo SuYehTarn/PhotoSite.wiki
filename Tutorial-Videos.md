@@ -2,7 +2,7 @@
 
 [https://youtu.be/etcQ0B7AFXU](https://youtu.be/etcQ0B7AFXU)
 
-This link is the overall tutorial for the project R-AWS. The video has the following contents,
+This link is the overall tutorial video for the project R-AWS. The video has the following contents,
 * Build Ruby on Rails programs
 * Build Docker image
 * Setup the S3 Bucket
