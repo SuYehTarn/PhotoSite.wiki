@@ -5,6 +5,8 @@ Photo Site is a project of a Ruby on Rails web application demonstration. Photo 
 1. Listing all users in a table on the front page.
 2. Presenting the photo-related data for each photo.
 
+![](https://github.com/SuYehTarn/PhotoSite/blob/main/wiki_img/33.png)
+
 In order to implement these functionalities, The basic skill of MVC framework is applied. User, Photo, and Comment models and related migrations are created. Controller and related routes for these two main functionalities are created. Some helpers for these functionalities are created. 
 
 ## Prepare Docker Image
