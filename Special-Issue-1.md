@@ -3,11 +3,11 @@ This section is about exporting a running EC2 instance. Since the previous secti
 ![](https://github.com/SuYehTarn/PhotoSite/blob/main/wiki_img/29.png)
 
 
-# Set S3 Bucket
+## Set S3 Bucket
 
 Create a bucket named ```photo-site-image```. Set ACL for the bucket. Create a sub-directory ```vms``` in the bucket.
 
-# Export EC2 Instance
+## Export EC2 Instance
 
 About exporting Ec2 instance, see this [guide](https://docs.aws.amazon.com/vm-import/latest/userguide/vmexport.html). The following paragraphs are an overview of the whole procedure. We run following commands on an EC2 instance of **Amazon Linux 2** since it already installed AWS CLI. Alternatively, [install AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html) in other environment.
 
@@ -35,7 +35,7 @@ aws ec2 create-instance-export-task --instance-id <instance-id> --target-environ
 
 After the exportation, rename the exported ```.ova``` file in the s3 bucket as ```export-i-ec2.ova``` for convenience.
 
-# Import Image
+## Import Image
 
 Create file ```trust-policy.json```
 ```
@@ -118,7 +118,7 @@ Go to AWS Console, select EC2 service.
 
 Select the imported AMI, launch as an EC2 instance.
 
-# Reinstate Photo Site
+## Reinstate Photo Site
 
 Start Docker with following command.
 ```
@@ -127,6 +127,6 @@ sudo systemctl start docker
 
 Run Docker container according to the steps in [Intro and Purpose](https://github.com/SuYehTarn/PhotoSite/wiki/Intro-and-Purpose) section.
 
-# Author
+## Author
 
 Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
