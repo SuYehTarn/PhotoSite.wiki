@@ -31,9 +31,3 @@ This link is the overall tutorial video for the project R-AWS. The video has the
 ## Demonstration of PhotoSite
 
 [https://youtu.be/lGfnveehZIQ](https://youtu.be/lGfnveehZIQ)
-
-## Author
-
-* Manikanta Kodali - mkodali@horizon.csueastbay.edu
-* Gangareddy Nachu - gnachu@horizon.csueastbay.edu
-* Yeh-Tarn Su - ysu19@horizon.csueastbay.edu
