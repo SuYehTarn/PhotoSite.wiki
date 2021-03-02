@@ -6,6 +6,3 @@ The Elastic IP address is an AWS service providing static IPv4 address for AWS E
 
 In some situations, using a Elastic IP address cost some fees. Allocating an elastic IP and associating with a running EC2 instance is free in some restrictions. However, in order to facilitate the utility of Elastic IP address, the service charge for about 0.005USD/hour if an Elastic IP address is not associated with a running EC2 instance. See [here](https://aws.amazon.com/ec2/pricing/on-demand/) for more details.
 
-# Author
-
-Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
