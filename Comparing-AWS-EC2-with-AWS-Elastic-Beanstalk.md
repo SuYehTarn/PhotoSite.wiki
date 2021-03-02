@@ -20,7 +20,3 @@ As an AWS EC2 only provides the computing core for a web application, AWS Elasti
 ## Reference
 
 [What is AWS Elastic Beanstalk?](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html)
-
-## Author
-
-Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
