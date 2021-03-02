@@ -107,8 +107,3 @@ Eventually, the Photo Site is accessible the public IPv4 DNS of the EC2 instance
 ## Tutorial Video
 
 [Overall Tutorial](https://youtu.be/etcQ0B7AFXU). More videos are provided in the [Tutorial Videos](https://github.com/SuYehTarn/PhotoSite/wiki/Tutorial-Videos) section.
-
-
-## Author
-
-Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
