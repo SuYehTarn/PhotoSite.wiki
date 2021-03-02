@@ -74,7 +74,3 @@ Using browser to connect with **http** protocol to the **port 3000**. The front 
 
 Click on the user name and access to ```/photo/index/<user-id>```. The page list all photos belong to the user with the specific id. Under Each Photo, list all comments to the photo.
 ![](https://github.com/SuYehTarn/PhotoSite/blob/main/wiki_img/28.png)
-
-# Author
-
-Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
