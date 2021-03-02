@@ -126,7 +126,3 @@ sudo systemctl start docker
 ```
 
 Run Docker container according to the steps in [Intro and Purpose](https://github.com/SuYehTarn/PhotoSite/wiki/Intro-and-Purpose) section.
-
-## Author
-
-Su, Yeh-Tarn - ysu19@horizon.csueastbay.edu
