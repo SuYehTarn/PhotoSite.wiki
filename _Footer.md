@@ -1,4 +1,4 @@
-## Author
+## Authors
 
 * Manikanta Kodali - mkodali@horizon.csueastbay.edu
 * Gangareddy Nachu - gnachu@horizon.csueastbay.edu
