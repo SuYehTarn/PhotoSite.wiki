@@ -33,6 +33,12 @@ Run following command to export the specified instance as ```.ova``` file to the
 aws ec2 create-instance-export-task --instance-id <instance-id> --target-environment vmware --export-to-s3-task file:///home/ec2-user/file.json
 ```
 
+Checking the progress during exporting.
+
+```
+aws ec2 describe-export-tasks --export-task-ids <export-id>
+```
+
 After the exportation, rename the exported ```.ova``` file in the s3 bucket as ```export-i-ec2.ova``` for convenience.
 
 ## Import Image
