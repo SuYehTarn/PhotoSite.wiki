@@ -126,3 +126,7 @@ sudo systemctl start docker
 ```
 
 Run Docker container according to the steps in [Intro and Purpose](https://github.com/SuYehTarn/PhotoSite/wiki/Intro-and-Purpose) section.
+
+## Reference
+
+* [Exporting an instance as a VM using VM Import/Export](https://docs.aws.amazon.com/vm-import/latest/userguide/vmexport.html#vmexport-prerequisites)
