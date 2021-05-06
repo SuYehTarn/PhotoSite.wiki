@@ -36,7 +36,7 @@ aws ec2 create-instance-export-task --instance-id <instance-id> --target-environ
 Checking the progress during exporting.
 
 ```
-aws ec2 describe-export-tasks --export-task-ids <export-id>
+aws ec2 describe-export-tasks --export-task-ids <export-task-id>
 ```
 
 After the exportation, rename the exported ```.ova``` file in the s3 bucket as ```export-i-ec2.ova``` for convenience.
